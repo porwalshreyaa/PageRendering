@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Users Data</title>
+</head>
+<body>
+  <h1>Users data</h1>
+  <ol id="usersList">
+  {% for user in users %}
+  <li>{{ user.username }} - ({{ user.company }} - {{user.department}})</li>
+{% endfor %}
+</ol>
+</body>
+</html>
